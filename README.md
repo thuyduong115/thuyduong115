@@ -4,7 +4,7 @@
 
 I take products from the first requirement to a running system: React / Node.js / FastAPI web apps with AI built in (computer vision, NLP, RAG), and once, a blockchain layer. I've led small teams through scoping, backlog and delivery, and worked with partners in Korea and Thailand.
 
-- 🏆 First Prize, Danang AI for Life 2024 · ICPC Vietnam Central Honorable Mention 2023
+- 🏆 Champion, Open Source Software, Vietnam Student Olympiad in Informatics (OLP) 2026 · Best Demo Award, Danang AI4Life 2026 · First Prize, Danang AI for Life 2024 · ICPC Vietnam Central Honorable Mention 2023
 - 🔭 Now building **UniAI Assistant**, grounded Q&A over university regulations (AI Living Lab 2026)
 - 🌏 Vietnamese · English (TOEIC 735) · Chinese (HSK4) · learning Korean and Thai
 - 📫 [duongttt.id.vn](https://duongttt.id.vn) · duongttt.dev@gmail.com
@@ -35,7 +35,7 @@ I take products from the first requirement to a running system: React / Node.js 
 | Project | What it is | Stack |
 |---|---|---|
 | 🌱 **GreenChain** | Farm-to-shelf traceability: every supply-chain step signed on-chain, YOLOv8 spoilage check and XGBoost quality score with SHAP. I led the project and built the full stack. | Solidity · Node.js · React · FastAPI · PostgreSQL |
-| 🎓 **UniAI Assistant** | RAG over university regulations: cites down to the clause and refuses without evidence. VI / EN / KO. | FastAPI · Qdrant · Redis · React |
+| 🎓 **UniAI Assistant** | RAG over university regulations: cites down to the clause and refuses without evidence. VI / EN / KO. Best Demo Award, Danang AI4Life 2026. | FastAPI · Qdrant · Redis · React |
 | 📊 **VKU TeachingQC** | Sentiment analytics of 120k+ student comments with PhoBERT and an ontology / knowledge graph. | PhoBERT · RDF/SPARQL · FastAPI · React |
 | 🧾 **ExScan** | Transcript scanning with YOLOv8 + Transformer OCR. First Prize, AI for Life 2024. PM & BA. | Python · React |
 | 🕸️ [**PropaGraph**](https://github.com/thuyduong115/PropaGraph-Fake-news-detection) | Fake-news detection from propagation graphs (GCN, GAT, GraphSAGE, GIN) with an early-detection demo. | PyG · FastAPI · React |
@@ -61,9 +61,13 @@ I take products from the first requirement to a running system: React / Node.js 
 
 ---
 
-## 🏆 Certificates
+## 🏆 Awards & Certificates
 
 <table>
+  <tr>
+    <td width="50%"><img src="./images/olp-2026-oss-champion.jpg" alt="Champion, Open Source Software – Vietnam Student Olympiad in Informatics (OLP) 2026, team VKU.VIC" width="100%"/></td>
+    <td width="50%"><img src="./images/ai4life-2026-best-demo.jpg" alt="Best Demo Award – Danang AI4Life 2026, team VIC with UniAI Assistant" width="100%"/></td>
+  </tr>
   <tr>
     <td width="50%"><img src="./images/ai-for-life-2024-first-prize.jpg" alt="First Prize – Danang AI for Life 2024" width="100%"/></td>
     <td width="50%"><img src="./images/ai-challenge-2024.jpg" alt="Encouragement Prize – AI Challenge 2024" width="100%"/></td>
